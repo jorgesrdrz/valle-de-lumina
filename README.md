@@ -8,7 +8,7 @@ Necesitas **Minecraft Java 1.21.1 · NeoForge 21.1.262 · Java 21 de 64 bits**. 
 2. Una vez autorizado, busca el mensaje fijado **Packs actuales de Valle de Lúmina** en el canal de instrucciones de Discord. Descarga **un** archivo: **.mrpack** para Modrinth App, o **.zip** para instalación manual. Son dos formatos del mismo pack.
 3. Usa únicamente el inicio de sesión de Microsoft para tu cuenta oficial. No escribas la contraseña de Microsoft en Discord, GitHub ni en formularios de instalación.
 
-Este repositorio es una guía con comprobaciones. Los paquetes completos se obtienen mediante el acceso autorizado de la comunidad.
+Este repositorio contiene la guía y las comprobaciones, no los archivos `.jar` del pack. El ZIP de instalación manual se localiza según el paso 2, no en **Code → Download ZIP** de GitHub.
 
 ## Opción 1: Modrinth App (la forma más fácil)
 
@@ -29,6 +29,17 @@ Este repositorio es una guía con comprobaciones. Los paquetes completos se obti
 8. En el launcher, selecciona el perfil **Valle de Lúmina / NeoForge 21.1.262** y pulsa **Jugar**.
 
 Si ya usas otro launcher compatible y autorizado, crea en él una instancia nueva con **Minecraft Java 1.21.1 + NeoForge 21.1.262 + Java 21** y sigue el paso 7 usando **su** directorio de juego. El ZIP no instala el launcher, no crea cuentas y no concede acceso al servidor.
+
+## Opción 3: TLauncher (si ya lo usas, Windows)
+
+1. Pulsa **TL MODS** abajo a la derecha. En la pantalla **Paquetes de Mods**, pulsa **Crear** en la barra superior. No busques NeoForge en la pestaña **Mods**: se elige al crear el perfil.
+2. Pon **Valle-de-Lumina** como nombre y elige **NeoForge** como cargador, **1.21.1** como versión de Minecraft y **21.1.262** como versión de NeoForge. TLauncher puede sugerir otra versión: comprueba el número. Si no ofrece **21.1.262**, no elijas otra al azar; usa la opción 1 o 2 de esta guía.
+3. Pulsa **Crear**, vuelve a la pantalla principal y selecciona **Valle-de-Lumina** en el desplegable inferior, junto a **Entrar al juego**. Inícialo una vez, espera al menú principal y cierra Minecraft.
+4. Pulsa el icono de carpeta abajo a la derecha. Desde la carpeta del juego, entra en **versions → Valle-de-Lumina**. La ruta habitual en Windows es `%APPDATA%\.minecraft\versions\Valle-de-Lumina`. Si cambiaste el directorio, parte de la ubicación que abre el icono. **No uses la carpeta `mods` general de `.minecraft` para este perfil.**
+5. Descarga el **ZIP de instalación manual** indicado al principio y usa **Extraer todo**. Abre la carpeta extraída hasta ver `mods`, `config`, `defaultconfigs`, `resourcepacks` y `shaderpacks`. Copia esas carpetas directamente dentro de **versions → Valle-de-Lumina**, no el ZIP ni la carpeta exterior que las contiene. Los `.jar` deben quedar en `Valle-de-Lumina\mods\`, sin otro `mods` dentro. Si Windows pide combinar carpetas o reemplazar configuraciones, hazlo solo en el perfil nuevo.
+6. Vuelve a abrir el perfil **Valle-de-Lumina**. No instales mods sueltos desde el catálogo ni los actualices: deben ser los mismos archivos del pack del servidor.
+
+[Guía de NeoForge en TLauncher](https://tlauncher.org/en/how-install-neoforge.html) · [Dónde guarda TLauncher sus perfiles](https://tlauncher.org/en/where-to-find-mc-saves-folder.html)
 
 ## Entra al servidor
 
